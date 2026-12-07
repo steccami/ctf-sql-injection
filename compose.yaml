@@ -1,0 +1,12 @@
+services:
+  sqli-ctf:
+    build: .
+    container_name: sqli-ctf
+    ports:
+      - "0.0.0.0:5000:5000"
+    volumes:
+      - ctf-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  ctf-data:
